@@ -1,0 +1,2 @@
+# Adm
+administrasi sekolah
